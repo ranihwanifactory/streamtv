@@ -1,0 +1,7 @@
+{
+  "name": "OmniStream AI",
+  "description": "A next-generation media streaming experience combining Live TV and Radio with AI-driven curation and a mood-adaptive interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
